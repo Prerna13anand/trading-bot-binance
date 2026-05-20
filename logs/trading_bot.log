@@ -1,0 +1,42 @@
+2026-05-20 17:54:24 - trading_bot - ERROR - Fatal error in main
+Traceback (most recent call last):
+  File "C:\Users\prern\trading_bot\cli.py", line 354, in main
+    with BinanceFuturesClient() as client:
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\prern\trading_bot\bot\client.py", line 34, in __init__
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: API credentials not provided. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables or pass them as parameters.
+2026-05-20 17:54:52 - trading_bot - ERROR - Fatal error in main
+Traceback (most recent call last):
+  File "C:\Users\prern\trading_bot\cli.py", line 354, in main
+    with BinanceFuturesClient() as client:
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\prern\trading_bot\bot\client.py", line 34, in __init__
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: API credentials not provided. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables or pass them as parameters.
+2026-05-20 17:55:50 - trading_bot - ERROR - Fatal error in main
+Traceback (most recent call last):
+  File "C:\Users\prern\trading_bot\cli.py", line 354, in main
+    with BinanceFuturesClient() as client:
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\prern\trading_bot\bot\client.py", line 34, in __init__
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: API credentials not provided. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables or pass them as parameters.
+2026-05-20 18:06:23 - trading_bot - INFO - Placing order: BUY 0.001 BTCUSDT (MARKET)
+2026-05-20 18:06:24 - trading_bot - ERROR - HTTP Error: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-05-20 18:06:24 - trading_bot - ERROR - Failed to place order: Invalid API-key, IP, or permissions for action
+2026-05-20 18:06:24 - trading_bot - INFO - Client session closed
+2026-05-20 18:18:40 - trading_bot - INFO - Fetching exchange information...
+2026-05-20 18:18:41 - trading_bot - INFO - Client session closed
+2026-05-20 18:39:56 - trading_bot - INFO - Placing order: BUY 0.001 BTCUSDT (MARKET)
+2026-05-20 18:39:57 - trading_bot - INFO - Order placed successfully. Order ID: 13167923942
+2026-05-20 18:39:57 - trading_bot - INFO - Client session closed
+2026-05-20 18:41:17 - trading_bot - INFO - Placing order: SELL 0.001 BTCUSDT (LIMIT) @ 120000.0
+2026-05-20 18:41:18 - trading_bot - INFO - Order placed successfully. Order ID: 13167928993
+2026-05-20 18:41:18 - trading_bot - INFO - Client session closed
